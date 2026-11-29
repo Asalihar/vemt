@@ -49,3 +49,40 @@ nav a {
 nav a:hover {
     text-decoration: underline; /* Underline on hover */
 }
+
+/* Content maintained through Pages CMS. The original header replaces no theme. */
+.editorial-content {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 20px;
+    overflow-wrap: anywhere;
+}
+.editorial-content img, .project-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 18px auto;
+}
+.editorial-content:empty { display: none; }
+.editorial-content ul, .editorial-content ol { display: table; margin: 1em auto; text-align: left; }
+.editorial-content table { max-width: 100%; border-collapse: collapse; margin: 1em auto; }
+.editorial-content td, .editorial-content th { padding: 8px; border: 1px solid #ccc; }
+.archive { max-width: 840px; margin: 0 auto; padding: 0 20px 45px; }
+.project { border-top: 1px solid #ddd; margin: 32px 0; padding: 22px 0 26px; }
+.project h2 { margin: 0 0 10px; }
+.project-category { font-size: .85rem; color: #555; }
+.project-image { max-height: 620px; object-fit: contain; }
+.project-body { text-align: left; padding: 0; }
+.media-button, .project-link { display: inline-block; margin: 12px 8px; padding: 8px 14px; border: 1px solid #333; color: #333; background: #fff; font: inherit; text-decoration: none; cursor: pointer; }
+.media-button:hover, .project-link:hover { background: #f4f4f4; }
+.media-frame { display: block; width: 100%; max-width: 720px; margin: 18px auto; border: 0; }
+.media-frame.video { aspect-ratio: 16 / 9; }
+.media-frame.audio { height: 352px; }
+a:focus-visible, button:focus-visible { outline: 2px solid #333; outline-offset: 3px; }
+@media (max-width: 600px) {
+    header { padding: 14px 12px; gap: 8px; }
+    .logo img { height: 58px; margin-right: 2px; }
+    nav { gap: 7px; flex-wrap: wrap; justify-content: flex-end; }
+    nav a { margin: 0 5px; font-size: .8rem; }
+    main > h1, main > h2 { padding: 0 14px; }
+}
