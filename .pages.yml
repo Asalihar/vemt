@@ -1,0 +1,110 @@
+media:
+  input: media
+  output: /media
+  rename: safe
+content:
+  - name: home
+    label: Homepage
+    type: file
+    path: content/home.json
+    format: json
+    fields:
+      - name: heading
+        label: Main heading
+        type: string
+        required: true
+      - name: subheading
+        label: Subheading
+        type: string
+      - name: body
+        label: Extra text and images
+        type: rich-text
+        options:
+          format: html
+          switcher: false
+  - name: about
+    label: About VEMT
+    type: file
+    path: content/about.json
+    format: json
+    fields:
+      - name: heading
+        label: Heading
+        type: string
+        required: true
+      - name: body
+        label: Text and images
+        type: rich-text
+        options:
+          format: html
+          switcher: false
+  - name: contact
+    label: Contact
+    type: file
+    path: content/contact.json
+    format: json
+    fields:
+      - name: heading
+        label: Heading
+        type: string
+        required: true
+      - name: body
+        label: Contact details
+        type: rich-text
+        options:
+          format: html
+          switcher: false
+  - name: archive
+    label: Project archive
+    type: file
+    path: content/projects.json
+    format: json
+    fields:
+      - name: heading
+        label: Archive heading
+        type: string
+        required: true
+      - name: intro
+        label: Introduction
+        type: rich-text
+        options:
+          format: html
+          switcher: false
+      - name: projects
+        label: Projects
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: category
+            label: Category
+            type: select
+            options:
+              values: [Māksla, Mūzika, Sabiedrība, Vide, Cits]
+          - name: image
+            label: Cover image
+            type: image
+          - name: image_alt
+            label: Image description (for accessibility)
+            type: string
+          - name: body
+            label: Project story
+            type: rich-text
+            options:
+              format: html
+              switcher: false
+          - name: media_url
+            label: Music, video or project link
+            description: Paste a YouTube, Vimeo or Spotify URL to offer a player, or another URL to link to it.
+            type: string
+          - name: published
+            label: Show on the website
+            description: Turn off to hide the project from the archive. This is not a private draft because the repository is public.
+            type: boolean
+            default: true
