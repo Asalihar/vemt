@@ -1,20 +1,21 @@
-# Editing VEMT without code
+# VEMT — editorial site and Pages CMS
 
-The website remains ordinary HTML, CSS and JavaScript hosted on GitHub Pages. Pages CMS saves the text and uploaded pictures in this repository. No theme, database, or new hosting service is required.
+The illustrated, bilingual VEMT design is now editable without touching code. The four sample projects are explicitly marked as concepts, and the original Latvian jokes are retained.
 
-## Set up the editor once
+## Edit it
 
-1. Open [Pages CMS](https://app.pagescms.org/) and sign in with GitHub.
-2. Install the Pages CMS GitHub app and grant it access to **Asalihar/vemt only**.
-3. Choose the VEMT repository. While this branch is under review, select **vemt-cms-setup**. Once it is merged into main, choose **main** instead.
-4. The dashboard reads the configuration automatically from `.pages.yml`. Open Homepage, About VEMT, Contact, or Project archive.
+1. Open https://app.pagescms.org/ and sign in with GitHub.
+2. Choose `Asalihar/vemt` and the branch containing this redesign (`vemt-editorial-cms` for review; `main` after merge).
+3. Open **Homepage**, **About VEMT**, **Contact** or **Project archive**.
+4. Edit the fields and save. Use the Media area to upload images. Add or reorder project entries via Project archive. Set Entry type to Project for real published work.
+5. English fields may be left blank to reuse Latvian text. Keep at most one project marked featured; otherwise the first featured entry is used.
 
-## Update VEMT
+Pages CMS edits the content and commits it to the selected GitHub branch. It is a visual content editor, not a drag-and-drop layout builder.
 
-- Edit the text or insert pictures in the visual editor, then Save.
-- In Project archive, add an item, choose a category, upload an optional cover image, and write the story. You can add a link to YouTube, Vimeo, Spotify, or another project.
-- Toggle Show on the website if you want to hide a project. **This repository is public, so hidden content is still visible to anyone reading the source files.**
-- Use the Media area for pictures. Prefer reasonably sized JPEG, PNG or WebP images. Host large audio and video files on a media platform and paste their links instead.
-- Changes saved on `main` are published automatically once GitHub Pages finishes deploying. Changes saved on the review branch do not affect the live website.
+## See it online
 
-The original VEMT logo and stylesheet were retained. The archive starts empty. The contact page has a neutral placeholder until real contact details are chosen.
+GitHub Pages serves the configured publishing branch. Review the pull request before merging it into the publishing branch; if that is `main`, saving content on `main` will trigger the next GitHub Pages deployment. Do not publish private information: the repository is public, including unpublished archive entries. The existing CNAME/domain configuration is unchanged.
+
+The original /kas.html, /kontakti.html and /arhivs.html paths redirect to the corresponding section of the redesigned site.
+
+The contact joke is displayed as a joke, with an emergency-only note for 112. Put real contact links in Actual contact details.
