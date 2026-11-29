@@ -1,5 +1,84 @@
 {
-  "heading": "ARHĪVS",
-  "intro": "",
-  "projects": []
+  "heading_lv": "Arhīvs.",
+  "note_lv": "Veidojas / dizaina paraugs",
+  "intro_lv": "",
+  "heading_en": "Archive.",
+  "note_en": "In the making / design sample",
+  "intro_en": "",
+  "projects": [
+    {
+      "title_lv": "Dzīvot starp sienām.",
+      "title_en": "Living between walls.",
+      "categories": [
+        "society",
+        "environment"
+      ],
+      "summary_lv": "Mājokļi, cilvēki un atšķirīgie priekšstati par to, ko nozīmē dzīvot labāk.",
+      "summary_en": "Housing, people and different ideas of what it means to live better.",
+      "story_lv": "<p>Iecere dokumentālai sarunu sērijai par dzīvi daudzdzīvokļu mājās — rēķiniem, kaimiņiem, iespējām un kopīgiem lēmumiem.</p>",
+      "story_en": "<p>A documentary series concept about everyday life in apartment buildings — bills, neighbours, possibilities and collective decisions.</p>",
+      "illustration": "housing",
+      "cover_image": "",
+      "image_alt": "",
+      "media_url": "",
+      "kind": "concept",
+      "featured": true,
+      "published": true
+    },
+    {
+      "title_lv": "Skaņa telpā.",
+      "title_en": "Sound in a room.",
+      "categories": [
+        "music"
+      ],
+      "summary_lv": "Mūzikas procesi, ieraksti un skaņas nospiedumi.",
+      "summary_en": "Musical processes, recordings and sonic traces.",
+      "story_lv": "<p>Iecere dokumentēt mēģinājumus, skaņdarbu tapšanu un neatkarīgās mūzikas praksi.</p>",
+      "story_en": "<p>A concept for documenting rehearsals, making songs and independent music practice.</p>",
+      "illustration": "sound",
+      "cover_image": "",
+      "image_alt": "",
+      "media_url": "",
+      "kind": "concept",
+      "featured": false,
+      "published": true
+    },
+    {
+      "title_lv": "Tapšanas brīdī.",
+      "title_en": "In the making.",
+      "categories": [
+        "art"
+      ],
+      "summary_lv": "Attēli, materiāli un mākslas darbi procesā.",
+      "summary_en": "Images, materials and artworks in progress.",
+      "story_lv": "<p>Radošo procesu arhīva iecere — tuvplāni, sarunas un nepabeigti darbi, kas atklāj, kā top māksla.</p>",
+      "story_en": "<p>A creative-process archive concept — close-ups, conversations and unfinished works that reveal how art is made.</p>",
+      "illustration": "visual",
+      "cover_image": "",
+      "image_alt": "",
+      "media_url": "",
+      "kind": "concept",
+      "featured": false,
+      "published": true
+    },
+    {
+      "title_lv": "Vieta, kur esam.",
+      "title_en": "The place we are.",
+      "categories": [
+        "environment",
+        "society"
+      ],
+      "summary_lv": "Pieraksti par attiecībām ar apkārtējo pasauli.",
+      "summary_en": "Notes on our relationship with the world around us.",
+      "story_lv": "<p>Vizuālu un rakstisku novērojumu iecere par telpu, dabu un cilvēkiem, kuri to apdzīvo.</p>",
+      "story_en": "<p>A concept for visual and written observations on space, nature and the people who inhabit it.</p>",
+      "illustration": "field",
+      "cover_image": "",
+      "image_alt": "",
+      "media_url": "",
+      "kind": "concept",
+      "featured": false,
+      "published": true
+    }
+  ]
 }
