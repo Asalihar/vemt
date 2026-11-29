@@ -1,27 +1,52 @@
 <!DOCTYPE html>
 <html lang="lv">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VEMT</title>
-    <link rel="stylesheet" href="/styles.css">
-    <script src="/assets/content.js" defer></script>
-</head>
-<body data-page="home">
-    <header>
-        <div class="logo">
-            <a href="/"><img src="/VEMT1.png" alt="VEMT"></a>
-        </div>
-        <nav aria-label="Galvenā navigācija">
-            <a href="/arhivs.html">ARHĪVS</a>
-            <a href="/kas.html">KAS IR VEMT?</a>
-            <a href="/kontakti.html">KONTAKTI</a>
-        </nav>
-    </header>
-    <main>
-        <h1 data-text="heading">Pazīstu vienu džeku, kam patīk vemstīties.</h1>
-        <h2 data-text="subheading">Vai zini par ko es runāju?</h2>
-        <div class="editorial-content" data-rich="body"></div>
-    </main>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="VEMT — neatkarīga telpa mākslai, mūzikai un sabiedrībai. ">
+<title>VEMT — lietas, ko vērts pamanīt</title>
+<style>
+:root{--paper:#f4f2eb;--ink:#161616;--muted:#6a6862;--rule:#c9c6bb;--accent:#b02923;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans)}a{color:inherit;text-decoration:none}button{font-family:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}button:disabled{cursor:default}::selection{background:#c7c1b5;color:var(--ink)}
+.shell{max-width:1540px;margin:auto;padding:0 clamp(20px,5vw,88px)}
+.top{height:106px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--ink);gap:24px}
+.brand{display:inline-flex;flex-direction:column;align-items:flex-start;font-family:"Times New Roman",serif;font-size:47px;line-height:.79;font-weight:400;letter-spacing:1px;flex-shrink:0}.brand span{display:block}
+.top-note{font-size:10px;letter-spacing:.12em;text-transform:uppercase;line-height:1.55;color:var(--muted);margin-left:10px;display:flex;align-items:center;gap:10px}
+.red-dot{width:7px;height:7px;background:var(--accent);border-radius:50%;display:inline-block;flex-shrink:0}
+nav{display:flex;gap:clamp(16px,3vw,48px);align-items:center;margin-left:auto;font-size:12px;letter-spacing:.045em;font-weight:700;text-transform:uppercase}nav a:hover,nav a:focus-visible{color:var(--accent)}.lang{border:0;background:none;font-size:11px;letter-spacing:.08em;padding:7px 0;color:var(--muted);white-space:nowrap}.lang:hover{color:var(--accent)}
+.mast{padding:40px 0 44px;display:grid;grid-template-columns:2.25fr 1fr;gap:8vw;align-items:end}.kicker{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;display:flex;align-items:center;gap:8px;color:var(--accent);margin:0 0 17px}.mast h1{font-family:var(--serif);font-size:clamp(54px,7.15vw,112px);font-weight:400;line-height:.94;letter-spacing:-.07em;margin:0;max-width:840px}.mast h1 em{font-weight:400;font-style:italic;letter-spacing:-.085em}.intro{border-left:1px solid var(--rule);padding-left:25px;max-width:340px;padding-bottom:2px}.intro p{font-size:16px;margin:0 0 12px;line-height:1.55}.intro .old{font:italic 15px/1.45 var(--serif);color:var(--muted)}.arrow{font-size:20px;color:var(--accent)}
+.feature{display:grid;grid-template-columns:1.55fr 1fr;min-height:395px;border:1px solid var(--ink);overflow:hidden}.figure{position:relative;background:#d4d2ca;min-height:330px;overflow:hidden}.figure svg,.card-art svg{width:100%;height:100%;display:block;object-fit:cover;position:absolute;inset:0}.fig-note{position:absolute;bottom:13px;left:14px;background:var(--paper);font-size:10px;letter-spacing:.09em;padding:5px 8px;text-transform:uppercase}.feature-copy{padding:clamp(22px,3.4vw,48px);display:flex;flex-direction:column;justify-content:space-between;background:#e6e3da}.feature-copy .index{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--muted);display:flex;justify-content:space-between;gap:12px}.feature-copy h2{font:400 clamp(32px,4.5vw,66px)/.98 var(--serif);letter-spacing:-.05em;margin:23px 0 18px}.feature-copy p{max-width:320px;font-size:15px;line-height:1.65;margin:0 0 22px}.linkbutton{background:none;border:0;border-bottom:1px solid var(--ink);padding:9px 0;display:flex;justify-content:space-between;gap:30px;align-items:center;align-self:flex-start;text-transform:uppercase;font-weight:700;letter-spacing:.08em;font-size:11px}.linkbutton:hover{color:var(--accent);border-color:var(--accent)}
+.archive{padding:75px 0 65px}.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;border-bottom:1px solid var(--ink);padding-bottom:13px}.section-head h2{font:400 clamp(36px,5.1vw,68px)/1 var(--serif);letter-spacing:-.055em;margin:0}.section-head p{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0}
+.filters{display:flex;gap:7px;align-items:center;flex-wrap:wrap;padding:18px 0 28px}.tag{padding:7px 12px;background:transparent;border:1px solid var(--rule);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.055em}.tag:hover{border-color:var(--ink)}.tag[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}.count{margin-left:auto;color:var(--muted);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 17px}.project{border:0;padding:0;background:none;text-align:left;display:block;width:100%;min-width:0}.card-art{aspect-ratio:1.43;overflow:hidden;background:#d8d5cb;position:relative;border:1px solid var(--ink)}.project .card-art svg{transition:transform .4s ease}.project:hover .card-art svg{transform:scale(1.035)}.meta{display:flex;justify-content:space-between;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;font-size:10px;padding:12px 0 7px;border-bottom:1px solid var(--rule)}.project h3{font:400 27px/1.13 var(--serif);letter-spacing:-.035em;margin:11px 0 7px;display:flex;justify-content:space-between;gap:10px}.project:hover h3{color:var(--accent)}.project p{font-size:13px;color:var(--muted);margin:0;line-height:1.5}.project .arr{font:400 19px/1 var(--sans);color:var(--accent);flex-shrink:0}
+.about{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);display:grid;grid-template-columns:1.4fr 1fr;gap:8vw;padding:45px 0}.about h2{font:400 clamp(42px,6vw,84px)/.97 var(--serif);letter-spacing:-.065em;margin:0}.about p{font-size:16px;max-width:420px;margin:0 0 18px;line-height:1.7}.small-label{font-size:10px;text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:var(--accent);margin-bottom:18px}
+footer{padding:29px 0 35px;display:flex;gap:32px;justify-content:space-between;align-items:center;color:var(--muted);font-size:11px;letter-spacing:.06em;text-transform:uppercase}footer a:hover{color:var(--accent)}.footer-right{text-align:right}
+dialog{background:var(--paper);color:var(--ink);border:1px solid var(--ink);max-width:min(650px,calc(100vw - 30px));width:650px;padding:0;max-height:90vh;overflow:auto}dialog::backdrop{background:#181818ad}.dialog-inner{padding:30px}.close{float:right;background:none;border:1px solid var(--ink);width:36px;height:36px;font-size:20px}.detail-art{position:relative;aspect-ratio:1.7;background:#d8d5cb;border:1px solid var(--ink);overflow:hidden;margin-top:25px}.detail-art svg{width:100%;height:100%;position:absolute;inset:0}.dialog-inner h2{font:400 46px/1.02 var(--serif);letter-spacing:-.05em;margin:14px 0}.dialog-inner p{margin:0 0 18px}.dialog-inner .subtle{color:var(--muted);font-size:13px}.empty{grid-column:1/-1;padding:40px 0;color:var(--muted)}
+@media(max-width:900px){.top-note{display:none}.mast{grid-template-columns:1.5fr 1fr;gap:4vw}.grid{grid-template-columns:repeat(2,1fr)}.feature{min-height:330px}.figure{min-height:280px}}
+@media(max-width:600px){.shell{padding:0 18px}.top{height:82px;gap:15px}.brand{font-size:36px}.top nav{gap:12px;font-size:10px;flex-wrap:wrap;justify-content:flex-end}.top nav a:nth-child(3){display:none}.mast{display:block;padding:32px 0 26px}.mast h1{font-size:clamp(52px,12vw,76px)}.intro{margin-top:25px;padding-left:15px;max-width:none}.intro p{font-size:14px}.intro .old{font-size:13px}.feature{grid-template-columns:1fr}.figure{min-height:0;aspect-ratio:1.55}.feature-copy{padding:22px}.feature-copy h2{font-size:43px}.section-head{align-items:end}.section-head p{font-size:9px;max-width:90px;text-align:right}.archive{padding:48px 0}.filters{gap:5px;padding-bottom:18px}.tag{font-size:9px;padding:6px 8px}.count{display:none}.grid{grid-template-columns:1fr;gap:27px}.project h3{font-size:27px}.about{grid-template-columns:1fr;gap:24px;padding:35px 0}footer{align-items:flex-start;gap:14px}.footer-right{max-width:130px}.dialog-inner{padding:20px}.dialog-inner h2{font-size:36px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.arrow-icon{display:inline-block;width:15px;height:15px;vertical-align:middle;background:currentColor;clip-path:polygon(20% 7%,94% 7%,94% 80%,83% 80%,83% 25%,14% 94%,6% 86%,75% 18%,20% 18%)}.arrow.down .arrow-icon{transform:rotate(90deg)}.arrow-icon.up{transform:rotate(-45deg)}.arrow-icon.small{width:9px;height:9px;margin-left:4px}.lang{display:flex;align-items:center;gap:5px}[hidden]{display:none!important}.editable-rich:empty{display:none}.editable-rich img,.editable-rich video{max-width:100%;height:auto}.editable-rich a{text-decoration:underline;text-underline-offset:3px}.editable-rich p{margin:12px 0}.editable-rich ul,.editable-rich ol{padding-left:22px}.figure img,.card-art img,.detail-art img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;display:block}.generic-art{position:absolute;inset:0;display:grid;place-items:center;font:italic 42px Georgia,serif;color:#69655b;background:repeating-linear-gradient(140deg,#d9d6cc 0 1px,#e7e4dc 1px 22px)}.media-button,.project-link{display:inline-block;margin:12px 10px 8px 0;padding:7px 10px;border:1px solid var(--ink);background:none;color:var(--ink);font:12px var(--sans);cursor:pointer}.media-frame{width:100%;border:0;display:block;margin:12px 0}.media-frame.video{aspect-ratio:16/9}.media-frame.audio{height:352px}.footer-right{max-width:430px}.footer-right .disclaimer{font-size:9px;text-transform:none;letter-spacing:0;margin-top:5px}.footer-right .editable-rich{text-transform:none;letter-spacing:0}.footer-right .editable-rich p{margin:7px 0}#homepageExtra{margin-bottom:25px}#homepageExtra:empty{display:none}#archiveIntro:not(:empty){padding:16px 0 0}.dialog-inner .editable-rich p{margin:0 0 12px}@media(max-width:600px){.footer-right{max-width:180px}.footer-right .disclaimer{font-size:9px}}
+</style></head>
+<body><div class="shell">
+<header class="top">
+<a class="brand" href="#home" aria-label="VEMT — sākums"><span>VE</span><span>MT</span></a>
+<div class="top-note"><span class="red-dot"></span><span data-i="topnote">Neatkarīga telpa<br>Rīga / Latvija</span></div>
+<nav aria-label="Navigācija"><a href="#archive" data-i="nav1">Arhīvs</a><a href="#about" data-i="nav2">Kas ir VEMT?</a><a href="#contact" data-i="nav3">Kontakti</a><button class="lang" id="lang" type="button" aria-label="Change language">LV / EN</button></nav>
+</header>
+<main id="home">
+<section class="mast">
+<div><p class="kicker"><span class="red-dot"></span><span data-i="kicker">Māksla / mūzika / sabiedrība / vide</span></p><h1 data-i="headline">Lietas, ko vērts <em>pamanīt.</em></h1></div>
+<div class="intro"><p data-i="intro">Vieta idejām, novērojumiem un lietām, kuras gribas radīt kopā.</p><p class="old" data-i="old">Pazīstu vienu džeku, kam patīk vemstīties. Vai zini, par ko es runāju?</p><span class="arrow down" aria-hidden="true"><i class="arrow-icon"></i></span></div>
+</section>
+<div id="homepageExtra" class="editable-rich"></div>
+<section class="feature" id="featured" aria-label="Featured project">
+<div class="figure" id="featuredArt"></div>
+<div class="feature-copy"><div class="index"><span data-i="featureIndex">01 / Iecere</span><span data-i="featureType">Sabiedrība + vide</span></div><div><h2 data-i="featureTitle">Dzīvot starp sienām.</h2><p data-i="featureDescription">Mājokļi, cilvēki un atšķirīgie priekšstati par to, ko nozīmē dzīvot labāk.</p></div><button class="linkbutton" id="featureOpen"><span data-i="more">Apskatīt ieceri</span><span aria-hidden="true"><i class="arrow-icon small"></i></span></button></div>
+</section>
+<section class="archive" id="archive"><div class="section-head"><h2 data-i="archiveHead">Arhīvs.</h2><p data-i="archiveNote">Veidojas / dizaina paraugs</p></div>
+<div class="editable-rich" id="archiveIntro"></div><div class="filters" id="filters" aria-label="Project filters"></div><div class="grid" id="projects"></div></section>
+<section class="about" id="about"><div><p class="small-label" data-i="aboutLabel">Kas ir VEMT?</p><h2 data-i="aboutTitle">Vide, es mīlu tevi.</h2></div><div><div id="aboutBody" class="editable-rich"><p>VEMT ir atvērta vieta radošiem un sociāliem meklējumiem.</p></div><a class="linkbutton" href="#contact"><span data-i="contactLink">Sazināties</span><span aria-hidden="true"><i class="arrow-icon small"></i></span></a></div></section>
+</main>
+<footer id="contact"><span>VEMT © 2026 <span class="red-dot"></span> <span data-i="footer">Dizaina koncepts</span></span><div class="footer-right"><span id="contactJoke">Zvani uz 112, lai sazinātos ar mūsu ekspertiem!</span><div id="contactDisclaimer" class="disclaimer">Joks — 112 tikai ārkārtas situācijām.</div><div id="contactDetails" class="editable-rich"></div></div><a href="#home" aria-label="Back to top"><i class="arrow-icon up" aria-hidden="true"></i></a></footer>
+</div>
+<dialog id="dialog" aria-labelledby="detailTitle"><div class="dialog-inner"><button type="button" class="close" id="close" aria-label="Close">×</button><p class="small-label" id="detailLabel"></p><div class="detail-art" id="detailArt"></div><h2 id="detailTitle"></h2><div id="detailDescription" class="editable-rich"></div><div id="detailMedia"></div><p class="subtle" id="detailNote"></p></div></dialog>
+<script src="/assets/editorial-data.js" defer></script><script src="/assets/editorial-cms.js" defer></script></body></html>
