@@ -3,108 +3,226 @@ media:
   output: /media
   rename: safe
 content:
-  - name: home
-    label: Homepage
-    type: file
-    path: content/home.json
-    format: json
+- name: home
+  label: Homepage
+  type: file
+  path: content/home.json
+  format: json
+  fields:
+  - name: headline_start_lv
+    label: Main headline (LV)
+    type: string
+    required: true
+  - name: headline_emphasis_lv
+    label: Italic headline ending (LV)
+    type: string
+  - name: kicker_lv
+    label: Small label above title (LV)
+    type: string
+  - name: intro_lv
+    label: Introduction (LV)
+    type: text
+  - name: joke_lv
+    label: Original joke / short text (LV)
+    type: text
+  - name: extra_lv
+    label: Additional text and images (LV)
+    type: rich-text
+    options:
+      format: html
+      switcher: false
+  - name: headline_start_en
+    label: Main headline (EN)
+    type: string
+  - name: headline_emphasis_en
+    label: Italic headline ending (EN)
+    type: string
+  - name: kicker_en
+    label: Small label above title (EN)
+    type: string
+  - name: intro_en
+    label: Introduction (EN)
+    type: text
+  - name: joke_en
+    label: Original joke / short text (EN)
+    type: text
+  - name: extra_en
+    label: Additional text and images (EN)
+    type: rich-text
+    options:
+      format: html
+      switcher: false
+- name: about
+  label: About VEMT
+  type: file
+  path: content/about.json
+  format: json
+  fields:
+  - name: title_lv
+    label: Heading (LV)
+    type: string
+    required: true
+  - name: body_lv
+    label: Text and images (LV)
+    type: rich-text
+    options:
+      format: html
+      switcher: false
+  - name: title_en
+    label: Heading (EN)
+    type: string
+  - name: body_en
+    label: Text and images (EN)
+    type: rich-text
+    options:
+      format: html
+      switcher: false
+- name: contact
+  label: Contact
+  type: file
+  path: content/contact.json
+  format: json
+  fields:
+  - name: joke_lv
+    label: Contact joke (LV)
+    type: text
+  - name: details_lv
+    label: Actual contact details (LV)
+    type: rich-text
+    options:
+      format: html
+      switcher: false
+  - name: joke_en
+    label: Contact joke (EN)
+    type: text
+  - name: details_en
+    label: Actual contact details (EN)
+    type: rich-text
+    options:
+      format: html
+      switcher: false
+- name: archive
+  label: Project archive
+  type: file
+  path: content/projects.json
+  format: json
+  fields:
+  - name: heading_lv
+    label: Archive heading (LV)
+    type: string
+    required: true
+  - name: note_lv
+    label: Small archive label (LV)
+    type: string
+  - name: intro_lv
+    label: Archive introduction (LV)
+    type: rich-text
+    options:
+      format: html
+      switcher: false
+  - name: heading_en
+    label: Archive heading (EN)
+    type: string
+  - name: note_en
+    label: Small archive label (EN)
+    type: string
+  - name: intro_en
+    label: Archive introduction (EN)
+    type: rich-text
+    options:
+      format: html
+      switcher: false
+  - name: projects
+    label: Projects
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title_lv}'
     fields:
-      - name: heading
-        label: Main heading
-        type: string
-        required: true
-      - name: subheading
-        label: Subheading
-        type: string
-      - name: body
-        label: Extra text and images
-        type: rich-text
-        options:
-          format: html
-          switcher: false
-  - name: about
-    label: About VEMT
-    type: file
-    path: content/about.json
-    format: json
-    fields:
-      - name: heading
-        label: Heading
-        type: string
-        required: true
-      - name: body
-        label: Text and images
-        type: rich-text
-        options:
-          format: html
-          switcher: false
-  - name: contact
-    label: Contact
-    type: file
-    path: content/contact.json
-    format: json
-    fields:
-      - name: heading
-        label: Heading
-        type: string
-        required: true
-      - name: body
-        label: Contact details
-        type: rich-text
-        options:
-          format: html
-          switcher: false
-  - name: archive
-    label: Project archive
-    type: file
-    path: content/projects.json
-    format: json
-    fields:
-      - name: heading
-        label: Archive heading
-        type: string
-        required: true
-      - name: intro
-        label: Introduction
-        type: rich-text
-        options:
-          format: html
-          switcher: false
-      - name: projects
-        label: Projects
-        type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{title}"
-        fields:
-          - name: title
-            label: Title
-            type: string
-            required: true
-          - name: category
-            label: Category
-            type: select
-            options:
-              values: [Māksla, Mūzika, Sabiedrība, Vide, Cits]
-          - name: image
-            label: Cover image
-            type: image
-          - name: image_alt
-            label: Image description (for accessibility)
-            type: string
-          - name: body
-            label: Project story
-            type: rich-text
-            options:
-              format: html
-              switcher: false
-          - name: media_url
-            label: Music, video or project link
-            description: Paste a YouTube, Vimeo or Spotify URL to offer a player, or another URL to link to it.
-            type: string
-          - name: published
-            label: Show on the website
-            description: Turn off to hide the project from the archive. This is not a private draft because the repository is public.
-            type: boolean
-            default: true
+    - name: title_lv
+      label: Project title (LV)
+      type: string
+      required: true
+    - name: summary_lv
+      label: Short description (LV)
+      type: text
+    - name: story_lv
+      label: Project story / images (LV)
+      type: rich-text
+      options:
+        format: html
+        switcher: false
+    - name: title_en
+      label: Project title (EN)
+      type: string
+    - name: summary_en
+      label: Short description (EN)
+      type: text
+    - name: story_en
+      label: Project story / images (EN)
+      type: rich-text
+      options:
+        format: html
+        switcher: false
+    - name: categories
+      label: Categories
+      type: select
+      options:
+        multiple: true
+        values:
+        - name: society
+          label: Society / Sabiedrība
+        - name: music
+          label: Music / Mūzika
+        - name: art
+          label: Art / Māksla
+        - name: environment
+          label: Environment / Vide
+    - name: cover_image
+      label: Upload a cover image
+      type: image
+      description: Optional. Overrides the sample illustration.
+    - name: image_alt
+      label: Cover image description
+      type: string
+    - name: illustration
+      label: Sample illustration
+      type: select
+      options:
+        values:
+        - name: none
+          label: No illustration
+        - name: housing
+          label: Apartment buildings
+        - name: sound
+          label: Sound waves
+        - name: visual
+          label: Art / collage
+        - name: field
+          label: Landscape
+    - name: media_url
+      label: Music, video or project link
+      type: string
+      description: Paste a YouTube, Vimeo or Spotify link to offer a player, or another
+        link.
+    - name: kind
+      label: Entry type
+      type: select
+      options:
+        values:
+        - name: concept
+          label: Concept / Iecere
+        - name: project
+          label: Project / Projekts
+    - name: featured
+      label: Show as featured project
+      type: boolean
+      description: The first entry marked featured appears on the homepage.
+      default: false
+    - name: published
+      label: Show on website
+      type: boolean
+      description: Turn off to hide the entry on the website. GitHub files are public,
+        so this is not a private draft.
+      default: true
