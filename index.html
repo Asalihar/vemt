@@ -1,25 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="lv">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VEMT</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/assets/content.js" defer></script>
 </head>
+<body data-page="home">
     <header>
         <div class="logo">
-            <a href="/" >
-            <img src="VEMT1.png" alt="Logo">
-                </a>
+            <a href="/"><img src="/VEMT1.png" alt="VEMT"></a>
         </div>
-        <nav>
-            <a href="kas">KAS IR VEMT?</a>
-            <a href="kontakti">KONTAKTI</a>
+        <nav aria-label="Galvenā navigācija">
+            <a href="/arhivs.html">ARHĪVS</a>
+            <a href="/kas.html">KAS IR VEMT?</a>
+            <a href="/kontakti.html">KONTAKTI</a>
         </nav>
     </header>
-<body>
-    <h1> Pazīstu vienu džeku, kam patīk vemstīties.</h1>
-    <h2> Vai zini par ko es runāju? <h2/> 
-    <p></p>
+    <main>
+        <h1 data-text="heading">Pazīstu vienu džeku, kam patīk vemstīties.</h1>
+        <h2 data-text="subheading">Vai zini par ko es runāju?</h2>
+        <div class="editorial-content" data-rich="body"></div>
+    </main>
 </body>
 </html>
